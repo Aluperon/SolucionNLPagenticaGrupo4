@@ -1,0 +1,14 @@
+temas: 
+cosmo – Estilo claro, moderno.
+flatly – Minimalista, tonos claros.
+darkly – Tema oscuro elegante.
+cyborg – Oscuro con contraste fuerte.
+journal – Estilo clásico, limpio.
+litera – Claro, con tipografía más marcada.
+minty – Verde suave, agradable.
+pulse – Vibrante, con colores llamativos.
+sandstone – Tonos cálidos y neutros.
+solar – Oscuro con colores cálidos.
+superhero – Oscuro con colores vivos.
+united – Tema claro con acentos rojos.
+
